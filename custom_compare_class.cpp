@@ -59,3 +59,23 @@ int main()
 
     return 0;
 }
+
+/*
+------input----
+5
+Rahim 3 68
+Karim 5 40
+Jabbar 2 50
+Halim 9 89
+Kuddus 10 40
+----outpur-----
+Karim 5 40
+Kuddus 10 40
+Jabbar 2 50
+Rahim 3 68
+Halim 9 89
+
+
+
+
+*/
